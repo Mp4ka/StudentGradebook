@@ -11,7 +11,9 @@ import ru.college.gradebook.databinding.ItemDisciplineBinding
 import ru.college.gradebook.domain.RiskReason
 
 class DisciplineAdapter(
-    private val onClick: (DisciplineUi) -> Unit
+    private val onClick: (DisciplineUi) -> Unit,
+    private val onLongClick: (DisciplineUi) -> Unit = {},
+    private val onMoreClick: (DisciplineUi, View) -> Unit = { _, _ -> }
 ) : ListAdapter<DisciplineUi, DisciplineAdapter.Holder>(Diff) {
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): Holder {
@@ -72,6 +74,11 @@ class DisciplineAdapter(
             }
 
             binding.root.setOnClickListener { onClick(item) }
+            binding.root.setOnLongClickListener {
+                onLongClick(item)
+                true
+            }
+            binding.more.setOnClickListener { view -> onMoreClick(item, view) }
         }
     }
 

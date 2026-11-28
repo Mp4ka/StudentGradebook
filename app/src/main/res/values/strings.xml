@@ -123,7 +123,32 @@
     <string name="risk_no_recent">нет оценок за %1$d дней</string>
     <string name="save">Сохранить</string>
     <string name="risk_summary">%1$d из %2$d требуют внимания</string>
+
+    <!-- Дисциплины: добавление и удаление -->
+    <string name="action_add">Добавить</string>
+    <string name="item_actions">Действия с дисциплиной</string>
+    <string name="action_add_discipline">Добавить дисциплину</string>
+    <string name="discipline_name_hint">Название дисциплины</string>
+    <string name="discipline_teacher_hint">Преподаватель (необязательно)</string>
+    <string name="discipline_name_error">Введите название дисциплины</string>
+    <string name="delete_discipline_title">Удалить дисциплину?</string>
+    <string name="delete_discipline_message">«%1$s» и все её оценки будут удалены. Действие необратимо.</string>
+    <string name="discipline_added">Дисциплина добавлена</string>
+    <string name="discipline_deleted">Дисциплина удалена</string>
+    <string name="discipline_quick_hint">Или выберите готовое название:</string>
+
+    <string-array name="discipline_suggestions">
+        <item>Математический анализ</item>
+        <item>Базы данных</item>
+        <item>Физика</item>
+        <item>История</item>
+        <item>Философия</item>
+        <item>Информатика</item>
+        <item>Химия</item>
+        <item>Литература</item>
+    </string-array>
 </resources>
+
 
 
 

@@ -81,6 +81,7 @@ app/src/main/java/ru/college/gradebook/
 | [docs/TEST_CASES.md](docs/TEST_CASES.md) | 20 тест-кейсов с результатами |
 | [docs/DEMO.md](docs/DEMO.md) | сценарий демонстрации |
 | [docs/USER_GUIDE.md](docs/USER_GUIDE.md) | инструкция пользователя |
+| [docs/Проект_и_вклад_Кудрявцева_Егора.docx](docs/Проект_и_вклад_Кудрявцева_Егора.docx) | отдельный отчёт о проекте и вкладе Егора |
 | [docs/word](docs/word) | вся проектная документация в формате Word |
 | [docs/reports](docs/reports) | личные отчёты участников по каждому спринту |
 | [SPRINT_JOURNAL.md](SPRINT_JOURNAL.md) | дневник спринтов |

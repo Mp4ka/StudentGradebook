@@ -40,6 +40,17 @@
             android:paddingBottom="16dp"
             app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
 
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fabAdd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="20dp"
+            android:contentDescription="@string/action_add_discipline"
+            android:src="@drawable/ic_plus"
+            app:backgroundTint="@color/brand_primary"
+            app:tint="@color/white" />
+
         <LinearLayout
             android:id="@+id/empty"
             android:layout_width="match_parent"
@@ -66,6 +77,14 @@
                 android:text="@string/empty_disciplines_body"
                 android:textColor="@color/ink_secondary"
                 android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/emptyAdd"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/action_add_discipline" />
         </LinearLayout>
     </FrameLayout>
 </LinearLayout>

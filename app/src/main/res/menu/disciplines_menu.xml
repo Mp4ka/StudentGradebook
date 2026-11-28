@@ -3,6 +3,12 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
+        android:id="@+id/action_add"
+        android:icon="@drawable/ic_plus"
+        android:title="@string/action_add_discipline"
+        app:showAsAction="always" />
+
+    <item
         android:id="@+id/action_threshold"
         android:title="@string/risk_threshold_menu"
         app:showAsAction="never" />

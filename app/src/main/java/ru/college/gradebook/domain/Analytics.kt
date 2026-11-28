@@ -12,7 +12,7 @@ data class MonthlyStats(
 
 object Analytics {
 
-    /** Средние баллы по месяцам в хронологическом порядке. */
+    /** Средние баллы по месяцам в порядке по датам. */
     fun monthly(grades: List<Grade>): List<MonthlyStats> =
         grades
             .groupBy { YearMonth.from(it.date) }

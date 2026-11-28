@@ -7,6 +7,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.launch
 import ru.college.gradebook.data.GradebookRepository
 import ru.college.gradebook.data.SettingsStore
 import ru.college.gradebook.domain.GradeMath
@@ -70,6 +71,14 @@ class DisciplinesViewModel(
             riskyCount = items.count { it.isRisk }
         )
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), DisciplinesUiState())
+
+    fun addDiscipline(name: String, teacherName: String?) {
+        viewModelScope.launch { repository.addDiscipline(name, teacherName) }
+    }
+
+    fun deleteDiscipline(id: Long) {
+        viewModelScope.launch { repository.deleteDiscipline(id) }
+    }
 }
 
 class DisciplinesViewModelFactory(
